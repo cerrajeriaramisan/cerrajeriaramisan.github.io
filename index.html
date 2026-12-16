@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cerrajería Ramisan</title>
+<meta name="description" content="Cerrajero de urgencias en Rivera, provincia de Buenos Aires: apertura de casas y autos, copias de llaves, cambio de cerraduras y cerraduras inteligentes.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-14 -14 128 128'%3E%3Crect x='-14' y='-14' width='128' height='128' rx='26' fill='%231a1c1e'/%3E%3Cpath fill='%23fff' transform='rotate(90 50 50)' d='M95.8 30A50 50 0 1 0 95.8 70L66.7 59A19 19 0 1 1 66.7 41Z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#1a1c1e;--up:#26292c;--line:#43474b;--mut:#b3b7bb;--ink:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Onest,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-weight:700;line-height:1.05;letter-spacing:-.03em;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,50px)}h3{font-size:21px;margin:0}p{margin:0}
+a{color:inherit}ul{list-style:none;margin:0;padding:0}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+section{padding-block:clamp(64px,9vw,120px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 26px;border-radius:8px;border:1.5px solid #fff;font:inherit;font-weight:700;text-decoration:none;background:#fff;color:#1a1c1e;cursor:pointer;transition:background .2s,color .2s}
+.btn:hover,.btn.alt{background:transparent;color:#fff}.btn.alt:hover{background:#fff;color:#1a1c1e}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- Logo: la "c" es una bocallave acostada -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="c" viewBox="0 0 100 100"><path d="M95.8 30A50 50 0 1 0 95.8 70L66.7 59A19 19 0 1 1 66.7 41Z"/></symbol>
+  <symbol id="rs" viewBox="110 0 152 100"><path d="M112 1.500H140V15C147 5 158 0 177 0L169 32C151 31 142 40 142 57V98.500H112Z"/><path d="M249 25C241 17 231 13 219 13C204 13 197 20 197 29.500C197 42 209 46 221 49.500C235 53.500 246 58 246 70.500C246 81 236 87 220 87C205 87 194 82 185 73" fill="none" stroke="currentColor" stroke-width="26"/></symbol>
+</svg>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--bg)}
+header .wrap{display:flex;align-items:center;gap:28px;height:76px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto;line-height:1.1;font-weight:500;font-size:15px}
+.mark{display:flex;gap:3.5px;height:34px;fill:currentColor}.mark svg{height:100%;width:auto}
+.mark svg:first-child{aspect-ratio:1;transition:transform .5s cubic-bezier(.6,0,.2,1)}.mark svg:last-child{aspect-ratio:1.52}
+.logo:hover .mark svg:first-child{transform:rotate(90deg)}
+header .mark svg:first-child{animation:girar .7s .3s cubic-bezier(.6,0,.2,1) backwards}
+@keyframes girar{from{transform:rotate(90deg)}}
+nav{display:flex;gap:26px}nav a{text-decoration:none;color:var(--mut);padding:10px 0}nav a:hover{color:#fff}
+nav a{background:linear-gradient(#fff,#fff) 0 calc(100% - 6px)/0 2px no-repeat;transition:background-size .3s,color .2s}nav a:hover{background-size:100% 2px}
+header .btn{min-height:44px;padding:0 18px}
+@media(max-width:820px){nav,header .btn{display:none}}
+</style>
+<header><div class="wrap">
+  <a class="logo" href="#inicio" aria-label="CRS, Cerrajería Ramisan, inicio">
+    <span class="mark"><svg viewBox="0 0 100 100"><use href="#c"/></svg><svg viewBox="0 0 152 100"><use href="#rs"/></svg></span><span>Cerrajería<br>Ramisan</span></a>
+  <nav><a href="#pedido">Pedir ayuda</a><a href="#servicios">Servicios</a><a href="#llaves">Llaves</a><a href="#contacto">Contacto</a></nav>
+  <a class="btn" data-tel href="#contacto">Llamar</a>
+</div></header>
+
+<style>
+#inicio{position:relative;padding:0;overflow:clip;background:#1a1c1e}
+#inicio .wrap{display:flex;align-items:center;min-height:min(760px,calc(100vh - 76px))}
+#video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:80% 100%}
+.lead{position:relative;z-index:1;width:min(580px,52%);padding:40px 0 12vh}
+h1{font-size:clamp(42px,5.4vw,72px)}
+.lead p{font-size:19px;color:#d2d5d7;max-width:28em;margin:22px 0 32px}
+#puerta{position:absolute;inset:0 0 0 55%;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+#puerta:focus-visible{outline-offset:-6px}
+/* Linterna: ilumina la pared donde está el mouse */
+#luz{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .5s;mix-blend-mode:overlay;background:radial-gradient(circle 300px at var(--x,50%) var(--y,50%),#fffc,#fff5 40%,transparent)}
+@media(hover:hover){#inicio:hover #luz{opacity:1}}
+/* Pantallas anchas: la escena entra completa y se funde con la pared */
+@media(min-width:1480px),(min-width:821px) and (min-aspect-ratio:17/10){#video{left:auto;right:max(0px,50vw - 700px);width:auto;aspect-ratio:16/9;-webkit-mask:linear-gradient(90deg,transparent,#000 42% 87%,transparent);mask:linear-gradient(90deg,transparent,#000 42% 87%,transparent)}}
+@media(max-width:820px){#inicio .wrap{display:block;min-height:0}.lead{width:auto;padding:36px 0 0}.lead p{margin-bottom:0}.lead .row{display:none}
+#video{position:static;display:block;height:430px;object-position:100% 100%;-webkit-mask:linear-gradient(transparent,#000 24%);mask:linear-gradient(transparent,#000 24%)}#puerta{inset:auto 0 0;height:400px}}
+</style>
+<main>
+<section id="inicio"><div class="wrap">
+  <div class="lead">
+    <h1>¿Te quedaste afuera? Te abro.</h1>
+    <p>Cerrajero de urgencias en Rivera, para casas, negocios y autos. También copias de llaves, cambios de cerradura y cerraduras inteligentes.</p>
+    <div class="row"><a class="btn" data-wa href="#contacto">Escribir por WhatsApp</a><a class="btn alt" data-tel href="#contacto">Llamar ahora</a></div>
+  </div>
+  </div>
+  <video id="video" src="puerta.mp4" poster="puerta.jpg" muted playsinline preload="auto" aria-hidden="true"></video>
+  <div id="luz"></div>
+  <button id="puerta" type="button" aria-label="Abrir o cerrar la puerta"></button>
+</section>
+
+<style>
+#pedido{background:var(--up)}
+#pedido .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px clamp(32px,6vw,88px);align-items:start}
+#pedido h2{grid-column:1/-1}
+fieldset{border:0;padding:0;margin:0}legend,.f{font-weight:500;padding:0;margin-bottom:10px;display:block}
+.op{display:block;border-bottom:1px solid var(--line);cursor:pointer}
+.op input{position:absolute;opacity:0}
+.op span{display:flex;align-items:center;gap:16px;min-height:60px;font-size:20px;color:var(--mut);transition:color .2s}
+.op svg{width:24px;height:24px;fill:#6c7176;transform:rotate(90deg);transition:transform .45s cubic-bezier(.6,0,.2,1),fill .2s;flex:none}
+.op:hover span,.op :checked+span{color:#fff}.op :checked+span svg{transform:none;fill:#fff}
+.op :focus-visible+span{outline:3px solid #fff;outline-offset:-3px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}
+.two input{width:100%;height:52px;border-radius:8px;border:1.5px solid #757a7f;background:var(--bg);color:#fff;font:inherit;padding:0 14px}
+.msg{background:#fff;color:#1a1c1e;border-radius:18px 18px 18px 4px;padding:26px 28px;position:sticky;top:100px}
+.msg small{font-size:14px;color:#5b6065}
+#texto{font-size:21px;line-height:1.45;margin:8px 0 24px;min-height:4.4em;overflow-wrap:anywhere}
+.msg .btn{width:100%;background:#1a1c1e;color:#fff;border-color:#1a1c1e}.msg .btn:hover{background:#fff;color:#1a1c1e}
+@media(max-width:820px){#pedido .wrap{grid-template-columns:minmax(0,1fr)}.msg{position:static}}
+@media(max-width:420px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="pedido"><div class="wrap">
+  <h2>Contame qué pasó</h2>
+  <form id="form">
+    <fieldset><legend>Elegí lo que más se parezca</legend><div id="ops"></div></fieldset>
+    <div class="two">
+      <label><span class="f">Tu nombre</span><input id="nombre" autocomplete="given-name" maxlength="60"></label>
+      <label><span class="f">Barrio o dirección</span><input id="lugar" autocomplete="street-address" maxlength="120"></label>
+    </div>
+  </form>
+  <div class="msg" id="msg"><small>Así me llega tu mensaje</small><p id="texto" aria-live="polite"></p><a class="btn" id="enviar" href="#contacto">Mandar por WhatsApp</a></div>
+</div></section>
+
+<style>
+#servicios .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px clamp(28px,5vw,72px);margin-top:56px}
+#servicios h3{font-size:26px;letter-spacing:-.02em;padding-bottom:18px;background:linear-gradient(#fff,#fff) 0 100%/100% 2px no-repeat}
+#servicios .ver h3,#servicios .g>:hover h3{animation:trazo .9s cubic-bezier(.5,0,.1,1) backwards}#servicios .g>:nth-child(2) h3{animation-delay:.15s}#servicios .g>:nth-child(3) h3{animation-delay:.3s}
+#servicios .g>:hover h3{animation-name:trazo2;animation-delay:0s}@keyframes trazo2{from{background-size:0 2px}}
+@keyframes trazo{from{background-size:0 2px}}
+#servicios li{padding:15px 0;border-bottom:1px solid var(--line);color:#dcdee0;transition:padding .25s,color .2s}#servicios li:hover{padding-left:10px;color:#fff}
+@media(max-width:820px){#servicios .g{grid-template-columns:minmax(0,1fr);margin-top:40px}}
+</style>
+<section id="servicios"><div class="wrap">
+  <h2>Qué hago</h2>
+  <div class="g">
+    <div><h3>Urgencias</h3><ul><li>Apertura de casas y departamentos</li><li>Apertura de autos</li><li>Llaves rotas dentro de la cerradura</li><li>Cerraduras trabadas o forzadas</li></ul></div>
+    <div><h3>Instalaciones</h3><ul><li>Cerraduras inteligentes</li><li>Cerraduras de seguridad</li><li>Cambio de cilindro y combinación</li><li>Cerrojos y pasadores</li></ul></div>
+    <div><h3>Llaves y arreglos</h3><ul><li>Copias de llaves</li><li>Llaves de auto</li><li>Reparación de cerraduras</li><li>Candados y accesorios</li></ul></div>
+  </div>
+</div></section>
+
+<style>
+#llaves{background:#fff;color:#1a1c1e;padding-bottom:clamp(48px,6vw,80px)}
+#llaves .top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px 60px;align-items:end;margin-bottom:56px}
+#llaves p{color:#4b5054}
+#tablero{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-top:10px solid #1a1c1e}
+#tablero li{text-align:center;font-weight:500;line-height:1.25}
+#tablero svg{display:block;margin:0 auto 18px;height:clamp(200px,21vw,260px);transform-origin:50% 5%;fill:#1a1c1e;overflow:visible}
+@media(max-width:820px){#llaves .top{grid-template-columns:minmax(0,1fr);margin-bottom:40px}#tablero{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 8px;border:0}#tablero li{border-top:8px solid #1a1c1e;margin:0 -4px 32px}}
+</style>
+<section id="llaves"><div class="wrap">
+  <div class="top"><h2>¿Qué llave necesitás copiar?</h2><p>Buscá la tuya en el tablero. Si no sabés cuál es, mandame una foto por WhatsApp.</p></div>
+  <ul id="tablero"></ul>
+</div></section>
+
+<style>
+#contacto .wrap{display:flex;flex-wrap:wrap;gap:32px 80px;align-items:end;justify-content:space-between}
+#contacto h2{margin-bottom:20px}#zona{color:var(--mut);margin-top:10px}
+#tel{display:block;width:fit-content;font-size:clamp(30px,4.6vw,54px);font-weight:700;letter-spacing:-.02em;line-height:1.15;font-variant-numeric:tabular-nums}
+.rueda{display:inline-block;height:1.15em;overflow:hidden;vertical-align:bottom}
+.rueda i{display:block;font-style:normal;transform:translateY(calc(var(--n)*-1.15em))}
+footer{background:#141617;padding:36px 0}footer .wrap{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;color:var(--mut);font-size:15px}footer .logo{color:#fff;margin:0}
+#barra{display:none}
+@media(max-width:820px){#barra{display:grid;grid-template-columns:1fr 1.5fr;gap:10px;position:fixed;inset:auto 0 0;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:#141617;z-index:6}#barra .btn{min-height:50px;padding:0 10px}footer{padding-bottom:110px}}
+</style>
+<section id="contacto"><div class="wrap">
+  <div><h2>Hablá con el cerrajero</h2><span id="tel"></span><p id="zona"></p></div>
+  <div class="row"><a class="btn" data-wa href="#contacto">Escribir por WhatsApp</a><a class="btn alt" data-tel href="#contacto">Llamar ahora</a></div>
+</div></section>
+</main>
+<footer><div class="wrap"><a class="logo" href="#inicio" aria-label="Volver al inicio"><span class="mark"><svg viewBox="0 0 100 100"><use href="#c"/></svg><svg viewBox="0 0 152 100"><use href="#rs"/></svg></span><span>Cerrajería<br>Ramisan</span></a><span>Aperturas, copias e instalaciones</span></div></footer>
+<div id="barra"><a class="btn alt" data-tel href="#contacto">Llamar</a><a class="btn" data-wa href="#contacto">WhatsApp</a></div>
+
+<script>
+{
+const DATOS = {
+  telefono:  '2923 42-9605',   // como se muestra
+  whatsapp:  '5492923429605',  // con país, solo números
+  zona:      'Rivera, provincia de Buenos Aires',
+};
+
+const OPCIONES = [
+  ['Me quedé afuera de casa', 'Me quedé afuera de casa y necesito que me abran.'],
+  ['Dejé las llaves en el auto', 'Dejé las llaves adentro del auto y necesito abrirlo.'],
+  ['Se rompió la llave o la cerradura', 'Se me rompió la llave o la cerradura y necesito arreglarla.'],
+  ['Perdí las llaves', 'Perdí las llaves y quiero cambiar la cerradura.'],
+  ['Quiero una cerradura inteligente', 'Quiero instalar una cerradura inteligente.'],
+  ['Necesito copias', 'Necesito hacer copias de llaves.'],
+];
+
+const aro = '<path fill-rule="evenodd" d="M40 6a32 32 0 1 0 0 64a32 32 0 1 0 0-64zM40 12a8 8 0 1 1 0 16a8 8 0 1 1 0-16z"/>';
+const LLAVES = [
+  ['Común', aro + '<path d="M30 64H50V88L44 94L50 101V108L43 115L50 123L45 130L50 137V145L42 152L50 160V168L40 182L30 172Z"/><path d="M35 78V168" stroke="#fff" stroke-width="2.500"/>'],
+  ['Doble paleta', '<path fill-rule="evenodd" d="M40 6C62 6 72 20 72 36S60 66 40 66S8 52 8 36S18 6 40 6zM40 16C26 16 20 26 20 36S28 55 40 55S60 46 60 36S54 16 40 16z"/><path d="M35 62H45V124H62V133H55V141H62V150H56V158H62V168H45V180H35V168H18V160H25V151H18V143H24V134H18V124H35Z"/><path d="M29 74H51V81H29Z"/>'],
+  ['En cruz', aro + '<path d="M27 66H53V78H48V96L55 102V112L49 118L55 125V136L50 142L55 149V162L46 178H34L25 162V149L30 142L25 136V125L31 118L25 112V102L32 96V78H27Z"/><path d="M37.500 84V176M42.500 84V176" stroke="#fff" stroke-width="2"/>'],
+  ['Tubular', aro + '<path d="M32 66H48V100H54V150H26V100H32Z"/><path d="M26 108H54" stroke="#fff" stroke-width="2.500"/><path d="M37 136H43V150H37Z" fill="#fff"/>'],
+  ['De auto con chip', '<path fill-rule="evenodd" d="M24 6H56Q70 6 69 22L64 70Q63 80 53 80H27Q17 80 16 70L11 22Q10 6 24 6zM33 13H47V22H33z"/><path d="M30 84H50V170L40 182L30 170Z"/><path d="M40 92V112L36 120L44 132L37 144L42 154V168" fill="none" stroke="#fff" stroke-width="4"/>'],
+  ['Con telemando', '<path fill-rule="evenodd" d="M26 4H54Q68 4 68 20V84Q68 100 54 100H26Q12 100 12 84V20Q12 4 26 4zM34 10H46V17H34z"/><g fill="none" stroke="#fff" stroke-width="2.500"><circle cx="40" cy="38" r="11"/><circle cx="40" cy="70" r="11"/><path d="M35.500 37V33.500a4.500 4.500 0 0 1 9 0V37M34.500 37H45.500V44H34.500ZM35.500 69V65a4.500 4.500 0 0 1 8.500-2M34.500 69H45.500V76H34.500Z"/></g><path d="M31 104H49V172L40 182L31 172Z"/><path d="M40 112V170" stroke="#fff" stroke-width="3"/>'],
+];
+
+const quieto = matchMedia('(prefers-reduced-motion:reduce)').matches;
+const $ = id => document.getElementById(id);
+const todos = (sel, fn) => document.querySelectorAll(sel).forEach(fn);
+const linkWa = texto => `https://wa.me/${DATOS.whatsapp}?text=${encodeURIComponent(texto)}`;
+
+$('ops').innerHTML = OPCIONES.map(([t], i) => `<label class="op"><input type="radio" name="op" id="op${i}" value="${i}"${i ? '' : ' checked'}><span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#c"/></svg>${t}</span></label>`).join('');
+$('tablero').innerHTML = LLAVES.map(([n, d]) => `<li><svg viewBox="0 0 80 186" aria-hidden="true"><path d="M40-12V16" stroke="#8b9095" stroke-width="4"/>${d}</svg>${n}</li>`).join('');
+
+$('zona').textContent = DATOS.zona;
+todos('[data-tel]', a => a.href = 'tel:+' + DATOS.whatsapp);
+const externo = a => { a.target = '_blank'; a.rel = 'noopener'; };
+todos('[data-wa]', a => { a.href = linkWa('Hola, necesito un cerrajero.'); externo(a); });
+externo($('enviar'));
+
+// Mensaje de WhatsApp
+const armar = e => {
+  const nombre = $('nombre').value.trim(), lugar = $('lugar').value.trim();
+  const op = OPCIONES[document.querySelector('[name=op]:checked').value][1];
+  const texto = `Hola${nombre ? ', soy ' + nombre : ''}. ${op}${lugar ? ` Estoy en ${lugar}.` : ''}`;
+  $('texto').textContent = texto;
+  if (e?.target.name === 'op') $('msg').animate([{ transform: 'scale(.97) translateY(6px)' }, { transform: 'scale(1.01)' }, { transform: 'none' }], quieto ? 0 : 320);
+  $('enviar').href = linkWa(texto);
+};
+$('form').addEventListener('input', armar);
+$('form').addEventListener('submit', e => e.preventDefault());
+armar();
+
+// Puerta: 0-2 s abre, 2-3 s queda abierta, 3-5 s cierra
+const video = $('video');
+const abierta = () => { video.currentTime = 2.4; };
+video.addEventListener('timeupdate', () => { if (video.currentTime > 2.1 && video.currentTime < 2.9) video.pause(); });
+$('puerta').addEventListener('click', () => {
+  if (!video.paused) return;
+  if (video.currentTime > 2 && !video.ended) video.currentTime = 3;
+  video.play();
+});
+if (quieto) abierta();
+$('inicio').addEventListener('pointermove', e => {
+  const r = $('inicio').getBoundingClientRect();
+  $('luz').style.setProperty('--x', e.clientX - r.left + 'px');
+  $('luz').style.setProperty('--y', e.clientY - r.top + 'px');
+});
+
+// Teléfono: los números giran como un candado de combinación
+$('tel').setAttribute('aria-label', DATOS.telefono);
+$('tel').innerHTML = [...DATOS.telefono].map(n => /\d/.test(n)
+  ? `<span class="rueda" aria-hidden="true"><i style="--n:${n}">${'0123456789'.replace(/./g, '$&<br>')}</i></span>`
+  : `<span aria-hidden="true">${n === ' ' ? '&nbsp;' : n}</span>`).join('');
+
+const ruedas = [...document.querySelectorAll('.rueda')];
+const girar = (rueda, espera = 0) => {
+  const i = rueda.firstChild, n = i.style.getPropertyValue('--n');
+  if (i.getAnimations().length) return;
+  i.animate([{ transform: `translateY(${(n < 5 ? -9 : 0) * 1.15}em)` }, { transform: `translateY(${n * -1.15}em)` }],
+    { duration: 900, delay: espera, fill: 'backwards', easing: 'cubic-bezier(.2,.7,.1,1)' });
+};
+ruedas.forEach(r => r.addEventListener('pointerenter', () => girar(r)));
+
+// Llaves: cuelgan como péndulos y el mouse las empuja
+const llaves = [...$('tablero').children].map(li => ({ li, svg: li.firstChild, a: 0, v: 0 }));
+let cuadro = 0, antes = 0;
+const mecer = t => {
+  const dt = Math.min((t - antes) / 1000, .03);
+  antes = t;
+  let quietas = true;
+  llaves.forEach(k => {
+    k.v += (-45 * k.a - 1.7 * k.v) * dt;
+    k.a += k.v * dt;
+    if (Math.abs(k.a) + Math.abs(k.v) > .1) quietas = false; else k.a = k.v = 0;
+    k.svg.style.transform = `rotate(${k.a}deg)`;
+  });
+  cuadro = quietas ? 0 : requestAnimationFrame(mecer);
+};
+const empujar = (k, fuerza) => {
+  k.v = Math.max(-170, Math.min(170, k.v + fuerza));
+  if (!cuadro) { antes = performance.now(); cuadro = requestAnimationFrame(mecer); }
+};
+let xAntes = null;
+$('tablero').addEventListener('pointermove', e => {
+  const k = llaves.find(k => k.li.contains(e.target));
+  if (k && xAntes !== null) empujar(k, (xAntes - e.clientX) * 5);
+  xAntes = e.clientX;
+});
+$('tablero').addEventListener('pointerleave', () => xAntes = null);
+
+// Se repite cada vez que la sección vuelve a entrar en pantalla
+const alVer = (el, entra, sale = () => {}) => {
+  let visto = false;
+  new IntersectionObserver(([e]) => {
+    if (!visto && e.intersectionRatio >= .3) { visto = true; entra(); }
+    else if (visto && !e.isIntersecting) { visto = false; sale(); }
+  }, { threshold: [0, .3] }).observe(el);
+};
+// Con las animaciones desactivadas en el sistema, solo queda lo que mueve el mouse
+if (!quieto) {
+  alVer($('inicio'), () => video.play().catch(abierta), () => { video.pause(); video.currentTime = 0; });
+  todos('#servicios .g > div', el => alVer(el, () => el.classList.add('ver'), () => el.classList.remove('ver')));
+  llaves.forEach((k, i) => alVer(k.li, () => setTimeout(empujar, i * 90, k, 130)));
+  alVer($('tel'), () => ruedas.forEach((r, i) => girar(r, i * 70)));
+}
+}
+</script>
+</body>
+</html>
